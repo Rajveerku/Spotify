@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="spotify.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    <nav>
+        <div class="left-half">
+            <div class="logo">
+                <i class="fa-brands fa-spotify"></i>
+            </div>
+            <div class="home-icon">
+                <i class="fa-solid fa-house"></i>
+            </div>
+            <div class="search-bar">
+                <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <input type="text" class="input-box" placeholder="What do you want to play ?">
+                <div class="brows"><i class="fa-solid fa-folder-open"></i></div>
+            </div>
+        </div>
+        <div class="right-half">
+            <div class="right-half-p1">
+                <p class="nav-text">Preminium</p>
+                <p class="nav-text">Support</p>
+                <p class="nav-text">Dawnload</p>
+            </div>
+            <div class="right-half-p2">
+                <div class="nav-text"><i class="fa-solid fa-download"></i>Install App</div>
+                <div class="nav-text">Sign up</div>
+                <button class="login-btn">log in</button>
+            </div>
+        </div>
+    </nav>
+    <div class="main">
+        <div class="main-left-part">
+            <div class="library">
+                <p>Your library</p>
+                <div>+</div>
+            </div>
+            <div class="box-container">
+                <div class="box">
+                    <h4>Create your first playlist</h4>
+                    <p>it's easy w'll help you</p>
+                    <button>create playlist</button>
+                </div>
+                <div class="box">
+                    <div class="box">
+                    <h4>Let's find some podcast to follow</h4>
+                    <p>We'll keep you updated on new episodes</p>
+                    <button>Browse podcasts</button>
+                </div>
+                </div>
+                <div class="status">
+                    <p>Legal</p>
+                    <p>Safety & privacy center</p>
+                    <p>Privacy policy</p>
+                    <p>Cookies</p>
+                    <p>Abouts Ads</p>
+                    <p>Accessibility</p>
+                    <p>Cookies</p>
+                    <p></p>
+                </div>
+                <div class="globe">
+                    <button><i class="fa-solid fa-globe"></i>English</button>
+                </div>
+            </div>
+        </div>
+        <div class="main-right-part">
+            <div class="music-section">
+               <h2>Trending Song</h2>
+               
+               <div class="songs">
+                  <div class="music-card">
+                      <img src="toh phir aao.webp" alt="">
+                      <div class="music-play-btn"><i id="1" class=" playmusic fa-solid fa-circle-play"></i></div>
+                      <div class="image-tital">Toh phir aao</div>
+                      <div class="image-description">Artist ever in my history</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="inaaam.webp" alt="">
+                       <div class="music-play-btn"><i id="2" class=" playmusic fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Inaam(Ft.Badshah)</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="shaky.webp" alt="">
+                       <div class="music-play-btn"><i id="3" class=" playmusic fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Shakey</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="tu-song.webp" alt="">
+                       <div class="music-play-btn"><i id="4" class=" playmusic fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Tu-song</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="mann ki lagan.webp" alt="">
+                       <div class="music-play-btn"><i id="5" class=" playmusic fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Mann ki lagan</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="kaho na pyar hai.webp" alt="">
+                       <div class="music-play-btn"><i id="6" class=" playmusic fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Kaho na pyar hai</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="jhol.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Jhol</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="coke.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Coke</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="tha tha tha.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Tha Tha Tha</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="midnight.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Midnight Hour</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                
+                </div>
+            
+            </div>
+            <div class="music-section Artist-section">
+               <h2>Popular Artists</h2>
+               
+               <div class="songs">
+                  <div class="music-card ">
+                      <img src="Pritam.webp" alt="">
+                      <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                      <div class="image-tital">Pritam</div>
+                      <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="AR.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">A.R Rahman</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="arijit.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="sachin-jigar.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Sachin-Jigar</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="vishal-sekhar.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Vishal-Shekhar</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="Atif.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Atif-Aslam</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="anurudh.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Anirudh Ravichander</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="udit narayan.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Udit narayan</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="honey sing.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Yo Yo Honey Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="shanker loy.webp" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Shanker-Ehsaan-Loy</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                
+                </div>
+            
+            </div>
+            <div class="music-section">
+               <h2>Popular songs</h2>
+               <div class="songs">
+                  <div class="music-card">
+                      <img src="1.jpg" alt="">
+                      <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                      <div class="image-tital">Arijit Sing</div>
+                      <div class="image-description">Artist ever in my history</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                
+                </div>
+            
+            </div>
+            <div class="music-section">
+               <h2>Popular songs</h2>
+               <div class="songs">
+                  <div class="music-card">
+                      <img src="1.jpg" alt="">
+                      <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                      <div class="image-tital">Arijit Sing</div>
+                      <div class="image-description">Artist ever in my history</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                    <div class="music-card">
+                       <img src="1.jpg" alt="">
+                       <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                       <div class="image-tital">Arijit Sing</div>
+                       <div class="image-description">Artist</div>
+                    </div>
+                
+                </div>
+            
+            </div>
+        </div>
+        </div>
+    </div>
+    <div class="player-bar">
+      <div class="now-bar">
+         <img src="1.jpg" alt="">
+         <div>
+            <div class="image-tital-info">Tital 1</div>
+            <div class="image-des-info">This is description for Tital 1</div>
+         </div>
+      </div>
+      <div class="music-controllar">
+         <div class="player">
+            <div ><i id="shuffle" class="player-btns fa-solid fa-shuffle"></i></div>
+            <div ><i id="backward" class=" player-btns fa-solid fa-backward-step"></i></div>
+            <div ><i  id="play" class=" player-btns fa-solid fa-circle-play"></i></div>
+            <div ><i id="forward" class=" player-btns fa-solid fa-forward"></i></div>
+            <div ><i id="repeat" class=" player-btns fa-solid fa-repeat"></i></div>
+         </div>
+         
+         <div>
+            <input type="range" id="progressbar" value="0">
+         </div>
+      </div>
+      <div></div>
+    
+    <script src="script.js"></script>
+    </div>
+
+    
+</body>
+</html>
